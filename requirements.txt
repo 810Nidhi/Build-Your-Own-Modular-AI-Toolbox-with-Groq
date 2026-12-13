@@ -1,0 +1,9 @@
+Streamlit
+Huggingface_hub
+Groq
+python-dotenv
+
+"""git commit -m "first commit"
+>> git branch -M main
+>> git remote add origin https://github.com/810Nidhi/AI-Assistant-Setup-Text-Responses.git
+>> git push -u origin main"""
